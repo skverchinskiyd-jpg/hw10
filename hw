@@ -1,0 +1,15 @@
+//1 
+function f(str, num) {
+    str = str.trim();
+    let added = false;
+    if (str.length < num) {
+        str = str.padEnd(num, "*");
+        added = true;
+        
+    }
+    return [str , added];
+    
+}
+console.log(f("       some text    "));
+console.log(f("   some text    ", 15 ));
+console.log(f("   some text    ", 3));
